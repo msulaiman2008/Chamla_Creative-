@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch and share my video.">
+  <title>My Video</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>My Website</strong>
+    <nav>
+      <a href="#video">Video</a>
+      <a href="#about">About</a>
+      <button type="button" id="theme-button" class="secondary">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="video">
+      <h1>Watch my video</h1>
+      <iframe
+        src="https://www.youtube.com/embed/ZoTmCf2K_Dw"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+      <div class="actions">
+        <button type="button" id="share-button">Share this page</button>
+        <a class="button secondary" href="https://youtu.be/ZoTmCf2K_Dw" target="_blank" rel="noopener">Watch on YouTube</a>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>Write a few lines about yourself or your video here.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> My Website</footer>
+  <script src="script.js"></script>
+</body>
+</html>
